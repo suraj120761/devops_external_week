@@ -1,4 +1,4 @@
-Step 2: Configure Git (if not already done)
+Step 33: Configure Git (if not already done)
 git config --global user.name "Your Name"
 git config --global user.email "your_email@example.com"
 
