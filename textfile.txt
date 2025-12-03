@@ -1,0 +1,74 @@
+Step 2: Configure Git (if not already done)
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+
+Step 3: Create a File and Commit Changes
+echo "Hello Git Lab" > file1.txt
+git add file1.txt
+git commit -m "Initial commit"
+
+Step 4: Connect to Remote Repository
+git remote add origin https://github.com/your_username/git_lab.git
+
+
+Replace URL with your GitHub/GitLab repo.
+
+Step 5: Push Local Changes to Remote
+git push -u origin master
+
+Step 6: Clone a Repository
+git clone https://github.com/your_username/git_lab.git
+cd git_lab
+
+Step 7: Create and Switch Branch
+git branch feature_branch
+git checkout feature_branch
+
+Step 8: Make Changes and Commit
+echo "Some changes in feature branch" >> file1.txt
+git add file1.txt
+git commit -m "Updated file1 in feature branch"
+
+Step 9: Merge Branch into Master
+git checkout master
+git merge feature_branch
+
+3. Merge Conflict
+
+Definition:
+A merge conflict occurs when Git cannot automatically combine changes from two branches because they modify the same part of a file differently.
+
+Example:
+
+master branch has:
+
+Hello Git Lab
+
+
+feature_branch changes it to:
+
+Hello Git Lab - feature update
+
+
+Merging will cause a conflict.
+
+Resolving Merge Conflict
+
+Git shows conflict in the file:
+
+<<<<<<< HEAD
+Hello Git Lab
+=======
+Hello Git Lab - feature update
+>>>>>>> feature_branch
+
+
+Edit the file manually to choose what to keep:
+
+Hello Git Lab - feature update
+
+
+Add the resolved file and commit:
+
+git add file1.txt
+git commit -m "Resolved merge conflict"
